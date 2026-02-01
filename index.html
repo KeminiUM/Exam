@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="display-wrapper">
+                <div class="display" id="display">0</div>
+            </div>
+            
+            <div class="buttons-grid">
+                <!-- Row 1 -->
+                <button class="btn btn-number" data-value="1">1</button>
+                <button class="btn btn-number" data-value="2">2</button>
+                <button class="btn btn-number" data-value="3">3</button>
+                <button class="btn btn-operator" data-value="*">×</button>
+                <button class="btn btn-operator" data-value="/">÷</button>
+                
+                <!-- Row 2 -->
+                <button class="btn btn-number" data-value="4">4</button>
+                <button class="btn btn-number" data-value="5">5</button>
+                <button class="btn btn-number" data-value="6">6</button>
+                <button class="btn btn-operator" data-value="+">+</button>
+                <button class="btn btn-operator" data-value="-">−</button>
+                
+                <!-- Row 3 -->
+                <button class="btn btn-number" data-value="7">7</button>
+                <button class="btn btn-number" data-value="8">8</button>
+                <button class="btn btn-number" data-value="9">9</button>
+                <button class="btn btn-operator" data-value="%">%</button>
+                <button class="btn btn-operator" data-value="^">^</button>
+                
+                <!-- Row 4 -->
+                <button class="btn btn-number" data-value=".">.</button>
+                <button class="btn btn-number" data-value="0">0</button>
+                <button class="btn btn-backspace" id="backspace">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/>
+                        <line x1="18" y1="9" x2="12" y2="15"/>
+                        <line x1="12" y1="9" x2="18" y2="15"/>
+                    </svg>
+                </button>
+                <button class="btn btn-clear" id="clear">C</button>
+                <button class="btn btn-equals" id="equals">=</button>
+            </div>
+        </div>
+        
+        <div class="dimension-label">460 × 367</div>
+        
+        <!-- History Section (Bonus) -->
+        <div class="history-section" id="history-section">
+            <h3>History</h3>
+            <div class="history-list" id="history-list">
+                <p class="history-empty">No calculations yet</p>
+            </div>
+            <button class="btn-clear-history" id="clear-history">Clear History</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
